@@ -1,0 +1,33 @@
+# ValveSwitchboard build property overrides
+#
+
+# Reset Arduino to bootloader mode before upload
+# ==============================================
+#
+# See https://arduino.github.io/arduino-cli/0.23/platform-specification/#1200-bps-bootloader-reset
+# These are already defined in AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\3.1.1\boards.txt
+# However for some reason are not honored by Visual Micro and have to be repeated here as an override.
+#
+# From the Windows command line we can instead execute
+#   mode {serial.port}: baud=1200
+# to force a reset by connecting and disconnecting the Arduino's port at 1200bps. Only after this will dfu-util
+# be able to detect the device for uploading.
+
+envie_m7.upload.use_1200bps_touch=true
+envie_m7.upload.wait_for_upload_port=true
+
+envie_m4.upload.use_1200bps_touch=true
+envie_m4.upload.wait_for_upload_port=true
+
+
+recipe.hooks.sketch.prebuild.1.pattern=cmd /c echo #define ADD_QUOTES_HELPER(s) #s                    >  "{sketch_path}/code_version.h"
+recipe.hooks.sketch.prebuild.2.pattern=cmd /c echo #define ADD_QUOTES(s) ADD_QUOTES_HELPER(s)         >> "{sketch_path}/code_version.h"
+
+recipe.hooks.sketch.prebuild.3.pattern=cmd /c echo | set /p dummyName=#define GIT_COMMIT              >> "{sketch_path}/code_version.h"
+recipe.hooks.sketch.prebuild.4.pattern=cmd /c git -C "{sketch_path}" describe --dirty --always --tags >> "{sketch_path}/code_version.h"
+
+recipe.hooks.sketch.prebuild.5.pattern=cmd /c echo | set /p dummyName=#define GIT_BRANCH              >> "{sketch_path}/code_version.h"
+recipe.hooks.sketch.prebuild.6.pattern=cmd /c git -C "{sketch_path}" rev-parse --abbrev-ref HEAD      >> "{sketch_path}/code_version.h"
+
+recipe.hooks.sketch.prebuild.7.pattern=cmd /c echo | set /p dummyName=#define SKETCH_NAME             >> "{sketch_path}/code_version.h"
+recipe.hooks.sketch.prebuild.8.pattern=cmd /c echo "{build.project_name}"                             >> "{sketch_path}/code_version.h"

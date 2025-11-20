@@ -1,0 +1,2254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{92690809-fbb4-404a-a634-c25345135f4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly">
+      <UniqueIdentifier>{8620e9a7-b9e2-4744-853b-3ea01e80c4cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core">
+      <UniqueIdentifier>{b9da3fae-bae0-4c94-b7fe-c9330f298bc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\api">
+      <UniqueIdentifier>{b513334b-a01e-49c5-a48b-4d6ad4225aa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\api\deprecated">
+      <UniqueIdentifier>{887204fc-addc-4967-bb5c-3a33d4799a58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\api\deprecated-avr-comp">
+      <UniqueIdentifier>{c544fb04-71e3-49fb-a970-87ad5523c198}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\api\deprecated-avr-comp\avr">
+      <UniqueIdentifier>{53a1bfde-616a-418f-b6a4-4de6f5d5a724}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\as_mbed_library">
+      <UniqueIdentifier>{27b91802-666f-49ff-b6a2-8b768206b575}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed">
+      <UniqueIdentifier>{8e5efd60-1464-4a8c-b85d-c92e5c61bb72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis">
+      <UniqueIdentifier>{de25cecf-fb6f-4786-8233-8bfb4725b3ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\CMSIS_5">
+      <UniqueIdentifier>{ee3613c7-0f8f-4ea6-8a63-193f7f0beec9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\CMSIS_5\CMSIS">
+      <UniqueIdentifier>{2f03c64a-b1c5-475f-af5c-c5366a3cbc80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\device">
+      <UniqueIdentifier>{7996d460-6a7c-4d98-806b-9e8453b73db4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\device\RTE">
+      <UniqueIdentifier>{ec9a8950-4638-47a2-8104-fceaad82c2fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\device\rtos">
+      <UniqueIdentifier>{9406d599-007a-448f-8e7c-44ce4946ff4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\cmsis\tests">
+      <UniqueIdentifier>{12ed257a-67fb-45d0-b233-5b62517600c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity">
+      <UniqueIdentifier>{e5828602-9f1e-4590-98e8-c8c331403c25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\cellular">
+      <UniqueIdentifier>{c03d3ecd-901c-4498-b521-becc516008f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\cellular\include">
+      <UniqueIdentifier>{312faf29-df13-45ae-a193-584dd826fbb2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\cellular\source">
+      <UniqueIdentifier>{d60dba11-9f13-4633-8831-d46fc58c6b48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\cellular\tests">
+      <UniqueIdentifier>{ad081d36-088e-40e3-a8eb-69243eb9075a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\docs">
+      <UniqueIdentifier>{5917fa12-42e0-467c-ab42-8ed4f5345116}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers">
+      <UniqueIdentifier>{98f5da00-60b9-4fbc-926e-a3f92716a4e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\ble">
+      <UniqueIdentifier>{81a62c31-65a1-40a1-a4a6-e26b3b41ce7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\cellular">
+      <UniqueIdentifier>{4a9d42a2-7429-4841-9735-89c138f9b023}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\emac">
+      <UniqueIdentifier>{a236263f-9275-4171-baf7-63e54eaf57b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\lora">
+      <UniqueIdentifier>{13fa5463-884b-40cd-ab39-b2ac61e328da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\mbedtls">
+      <UniqueIdentifier>{f269c16d-e5b0-41c6-8a1d-93e746b5c645}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\nfc">
+      <UniqueIdentifier>{249acc20-2d95-4bf9-8478-55d57d687681}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\drivers\wifi">
+      <UniqueIdentifier>{b568b10d-e294-4d45-8077-57ab44a95499}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE">
+      <UniqueIdentifier>{715e9404-082b-4baa-ba81-4368d184dec3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE\include">
+      <UniqueIdentifier>{ab0bfa84-e1bb-43ea-b96b-507a7c9d5bed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE\libraries">
+      <UniqueIdentifier>{44a7c645-934f-4cfa-ba10-be956af2a726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE\source">
+      <UniqueIdentifier>{9f160560-4567-4fe7-aff2-a86fb02248ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE\tests">
+      <UniqueIdentifier>{dbfa59b0-4e16-4973-9572-bc0e33e6a636}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\libraries">
+      <UniqueIdentifier>{aa958876-0198-4577-a25a-75546d221d84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\libraries\mbed-coap">
+      <UniqueIdentifier>{3ce25b71-cc94-4efb-b231-a07f5ac65325}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\libraries\nanostack-libservice">
+      <UniqueIdentifier>{85a1c7b5-f76a-4847-ba2f-469a38a64d69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\libraries\ppp">
+      <UniqueIdentifier>{85e9c2c2-9c47-47f6-a987-920cc304d61a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\libraries\tests">
+      <UniqueIdentifier>{4b7f10ee-c679-4a9d-925f-b194cbee0cd2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan">
+      <UniqueIdentifier>{7c48d19a-5929-4f86-a048-d1bcaee73f55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan\include">
+      <UniqueIdentifier>{a2774432-0ec9-40fe-b6b0-ac5419dbd361}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan\lorastack">
+      <UniqueIdentifier>{33feca53-183e-4778-98d2-abcfcd61b18f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan\source">
+      <UniqueIdentifier>{b6152e3b-4853-4511-b406-35f8f505e814}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan\system">
+      <UniqueIdentifier>{75551b57-a117-4ed3-9387-afaf37aa8546}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lorawan\tests">
+      <UniqueIdentifier>{dc66ac4e-c64d-4f39-a0e2-b51096c7c2e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lwipstack">
+      <UniqueIdentifier>{375e726c-5d64-4608-81fa-a3018a5f60ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lwipstack\include">
+      <UniqueIdentifier>{c043ffef-d91f-462f-a6d1-30f6a5493725}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lwipstack\lwip">
+      <UniqueIdentifier>{dd7bf2ef-3183-4b9d-a4ba-466db148ed96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lwipstack\lwip-sys">
+      <UniqueIdentifier>{a9eec8ce-7119-4f16-b448-c0f4cf40350a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\lwipstack\source">
+      <UniqueIdentifier>{1316aa66-8206-4558-b291-f9daf578d37a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls">
+      <UniqueIdentifier>{25fe472b-97e8-40cb-8a7e-0046291dbf19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls\include">
+      <UniqueIdentifier>{23035b21-6eff-4b3f-908b-a158b1591dba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls\platform">
+      <UniqueIdentifier>{eaaa4b22-1a87-46e7-87a0-817ab8b89138}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls\source">
+      <UniqueIdentifier>{eb88f88a-6205-4f51-855c-e733b975ab9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls\tests">
+      <UniqueIdentifier>{afd35a7d-e232-42bd-b197-5cf4eb2b147e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\mbedtls\tools">
+      <UniqueIdentifier>{4b05b2cf-1c60-4f66-a44a-12702803395b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack">
+      <UniqueIdentifier>{39c7276a-a898-4c60-ae16-6bd95386e6b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\coap-service">
+      <UniqueIdentifier>{fa9cd626-8055-42a8-a0ca-04683b8861ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\include">
+      <UniqueIdentifier>{276eb192-fe48-4726-99af-c7cfd93eef8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\mbed-mesh-api">
+      <UniqueIdentifier>{7894c521-5d7d-4f98-a649-22b666b11c53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos">
+      <UniqueIdentifier>{b11b92a2-6239-4b02-8687-f6ad23b1eb0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\sal-stack-nanostack">
+      <UniqueIdentifier>{cd5a0bd1-fe9a-4544-a04b-23e08790c8f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\sal-stack-nanostack-eventloop">
+      <UniqueIdentifier>{44361f6c-742f-4d6a-88ef-c643643e3454}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nanostack\source">
+      <UniqueIdentifier>{c831f339-5c1c-465c-bc9d-103b054c657e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\netsocket">
+      <UniqueIdentifier>{8b64b1dc-3585-4b31-9619-ef229b952da9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\netsocket\include">
+      <UniqueIdentifier>{cc326b5e-31bc-485e-b0ed-5c64c5b3f215}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\netsocket\source">
+      <UniqueIdentifier>{8eecf0a3-dc1b-443f-b132-b77e7eacf6c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\netsocket\tests">
+      <UniqueIdentifier>{a13bc965-9462-47d2-8352-0928dc87dc7a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc">
+      <UniqueIdentifier>{802ad9a3-4d2d-4741-adca-4a85afa0ee73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc\docs">
+      <UniqueIdentifier>{5f36317c-eb44-43a5-968f-8cd1f6ef968e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc\include">
+      <UniqueIdentifier>{a7349a64-c610-48c1-9de5-f02a6fdd1932}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc\libraries">
+      <UniqueIdentifier>{beac7be7-5c4d-4abc-9fc4-196c4aed22e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc\source">
+      <UniqueIdentifier>{fa67c346-33b7-4a0c-914f-d6d527910702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\connectivity\nfc\tests">
+      <UniqueIdentifier>{dac8f1bc-dcfb-41e7-b726-5c7f553d514a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docker_images">
+      <UniqueIdentifier>{ab07b48f-a87c-43be-94ba-6ccd889bce17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docker_images\mbed-os-env">
+      <UniqueIdentifier>{a80e4c92-c440-4d6a-86d4-3c9f65379a61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs">
+      <UniqueIdentifier>{d294fe9f-1a95-42a2-81f6-5c62f6f11832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\adr">
+      <UniqueIdentifier>{60f45844-2267-42f3-97e3-8def317e273a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\design-documents">
+      <UniqueIdentifier>{535cd8fb-1154-455b-91a8-f39655616055}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\design-documents\diagram_examples">
+      <UniqueIdentifier>{12df7099-6204-4af6-bf50-558cbc8783dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\design-documents\docker_management">
+      <UniqueIdentifier>{85ba7a1f-7baf-4007-9abc-bcebcfc707df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\design-documents\example_design">
+      <UniqueIdentifier>{4ade5876-135e-4b23-a01f-198e2ba71c0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\docs\design-documents\tools">
+      <UniqueIdentifier>{90ec4a50-4f45-4eb7-bee1-44ff4279ce63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers">
+      <UniqueIdentifier>{c774ff7f-10eb-4399-9c62-ae5e6d49ba40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\device_key">
+      <UniqueIdentifier>{a0c4b1ce-01d5-4d03-8c08-70072ed81b5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\device_key\include">
+      <UniqueIdentifier>{63e4a970-b90b-49f4-acbf-806c0f245e5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\device_key\source">
+      <UniqueIdentifier>{c8b44f86-7264-4d0f-9470-beec52cb6475}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\device_key\tests">
+      <UniqueIdentifier>{23634ccd-983a-4007-820c-d23656a5a5a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\docs">
+      <UniqueIdentifier>{7edc9805-3384-4770-8914-150b3304e9fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\docs\serial">
+      <UniqueIdentifier>{8c63f6d5-b4b9-4d5d-8dc5-8d13c0bb8b64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\include">
+      <UniqueIdentifier>{dce5373c-6d7d-4ce8-bdbb-20bfd9262638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\include\drivers">
+      <UniqueIdentifier>{422754f2-0d79-434b-8179-e3454052f447}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\source">
+      <UniqueIdentifier>{0d7eb4b4-b30b-4535-ac6c-2ec0d4a67f57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\tests">
+      <UniqueIdentifier>{c25e7721-bb5d-4025-a13c-c9dbabf4da4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\usb">
+      <UniqueIdentifier>{93aed3ac-7525-4b7d-9151-58e3206b49e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\usb\include">
+      <UniqueIdentifier>{5f509952-5790-4c16-9828-f3aa08b68103}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\usb\source">
+      <UniqueIdentifier>{34321603-7e4a-4a15-9825-f84bc73f1c52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\drivers\usb\tests">
+      <UniqueIdentifier>{c4d44bbe-1f2e-467d-9db7-a0761c915aae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events">
+      <UniqueIdentifier>{355eec00-3854-451d-9435-0b47704fac18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events\include">
+      <UniqueIdentifier>{14167df8-03e9-40e3-bb5c-8d19a9b389f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events\include\events">
+      <UniqueIdentifier>{42f0e4ac-dd5e-4959-81d0-6270983c3260}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events\source">
+      <UniqueIdentifier>{6d3bccbf-a391-4a4b-9ee6-ac7979f74960}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events\tests">
+      <UniqueIdentifier>{26975bb4-42dc-4d24-8356-e736e0a99691}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\events\tests\unit">
+      <UniqueIdentifier>{7ad36131-4760-4b72-838b-b25c20fc0ebc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\extern">
+      <UniqueIdentifier>{03b2e206-4ea1-49a7-bf0c-22d46b6361de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features">
+      <UniqueIdentifier>{21338555-fbc4-4adb-bb4b-c44bbbf2b923}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\deprecated_warnings">
+      <UniqueIdentifier>{9a96e70a-f6cb-421c-b5ff-babbea44d13e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\deprecated_warnings\FEATURE_LWIP">
+      <UniqueIdentifier>{4fe7f2ef-b3b5-46f7-8ad8-dbcf15862c33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\deprecated_warnings\FEATURE_NANOSTACK">
+      <UniqueIdentifier>{451bfc63-1194-4712-9ad0-a2b60b63e1da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\FEATURE_BOOTLOADER">
+      <UniqueIdentifier>{834488b2-6d62-48fa-817f-0fd75e0e45f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks">
+      <UniqueIdentifier>{597815b6-286c-49e4-9fc8-5c1247098809}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks\greentea-client">
+      <UniqueIdentifier>{09507900-c144-477e-a2a5-fc48c97375d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks\mbed-client-cli">
+      <UniqueIdentifier>{1aef358b-d68b-4a4f-b840-3b937515d143}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks\mbed-greentea-io">
+      <UniqueIdentifier>{3a74c998-acf2-482a-8c4c-119ef77666f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks\unity">
+      <UniqueIdentifier>{9b149943-44b1-4afc-9aeb-78f96972c01c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\features\frameworks\utest">
+      <UniqueIdentifier>{01b3fb13-64c4-4730-8819-962fbba03183}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal">
+      <UniqueIdentifier>{67817c4d-650b-4867-91c4-c54fc920049c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\docs">
+      <UniqueIdentifier>{3083f51f-4415-40f5-bce9-c6cff8ff1f25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\docs\img">
+      <UniqueIdentifier>{b77ce4f4-54f3-4ea5-8663-4db0c638901b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\include">
+      <UniqueIdentifier>{bb7d525f-55e1-4031-b564-65f3738ba6ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\include\hal">
+      <UniqueIdentifier>{d7e0fb2e-e20e-4417-beec-0abc426bd745}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\source">
+      <UniqueIdentifier>{e1e064cd-bff3-471f-b188-032424e0a069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\source\mpu">
+      <UniqueIdentifier>{31d18ef5-2ad4-4e74-aa91-c79226957863}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\TARGET_FLASH_CMSIS_ALGO">
+      <UniqueIdentifier>{42b0ee3f-5074-4e88-ba5c-c72586a512a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\tests">
+      <UniqueIdentifier>{83d5a07e-a5c2-4acb-93d1-9ccf41f2dec8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\tests\pinvalidate">
+      <UniqueIdentifier>{9c19beff-3f84-4afa-80d0-dbe4f311290b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\usb">
+      <UniqueIdentifier>{b2a143ed-430d-4a99-b494-c5e296a6f6cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\usb\include">
+      <UniqueIdentifier>{fcd24348-da9a-4909-9b48-d188373d23b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\usb\source">
+      <UniqueIdentifier>{163026e5-1ffc-46d4-a18e-cd8b57240f42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\hal\usb\TARGET_Templates">
+      <UniqueIdentifier>{e348326f-7ce9-4121-a36c-afeae9db830a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform">
+      <UniqueIdentifier>{c632a351-180b-4caf-b5c5-d5aa7369cf64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\bare_metal">
+      <UniqueIdentifier>{74e3023b-3150-4cfc-a54c-851cec9c5176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\cxxsupport">
+      <UniqueIdentifier>{757f4a1d-a7b3-4990-9fe7-f13946b7d844}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\docs">
+      <UniqueIdentifier>{82b34c2c-83bf-4d76-b603-8aec3cbd799d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\docs\clocks">
+      <UniqueIdentifier>{16f447fe-080b-4626-9d1e-c5852a3022ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\docs\crash-reporting">
+      <UniqueIdentifier>{86f3367e-66ee-487f-80d2-1b4fcbccbaa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\docs\memory-model">
+      <UniqueIdentifier>{4ea8ecfd-7ef6-4427-aac0-2d390da29fc2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\FEATURE_EXPERIMENTAL_API">
+      <UniqueIdentifier>{d5125f63-6aeb-4313-9a9b-850f3a6adeb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\FEATURE_EXPERIMENTAL_API\FEATURE_PSA">
+      <UniqueIdentifier>{2f7306a6-dbe6-45cc-9553-9eccf86e9241}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\include">
+      <UniqueIdentifier>{9d33e397-21e3-4762-b5c6-c11ac0e8b3e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\include\platform">
+      <UniqueIdentifier>{c23aa497-4ff6-4873-ab07-e8039308e82c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\mbed-trace">
+      <UniqueIdentifier>{43f26d6b-d560-45e1-83b2-66bb1eccc311}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\mbed-trace\include">
+      <UniqueIdentifier>{d689480f-522e-4cc0-a881-53f0ba4134a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\mbed-trace\source">
+      <UniqueIdentifier>{6f1c5172-5c6a-4f9d-bf9a-9da90d17c1bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\randlib">
+      <UniqueIdentifier>{ead1c712-4869-4cdc-8419-667d66609cd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\randlib\include">
+      <UniqueIdentifier>{7b3a20ef-8ee6-434e-b281-077926e0b9ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\randlib\source">
+      <UniqueIdentifier>{8727ff69-2dd2-485b-a724-892a54718d17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\randlib\tests">
+      <UniqueIdentifier>{7a1039e8-95f4-4e4a-8c37-817d0f332c1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\source">
+      <UniqueIdentifier>{588c149c-7418-4ffb-bd61-ab4335a1d128}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\source\minimal-printf">
+      <UniqueIdentifier>{dd572e2a-a1ab-403b-8131-2c75b7337db8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\source\TARGET_CORTEX_A">
+      <UniqueIdentifier>{894d309e-aa34-4840-a2bb-f963cead86d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\source\TARGET_CORTEX_M">
+      <UniqueIdentifier>{5b4b62dd-0afa-4aba-a573-c63d81f2575f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\platform\tests">
+      <UniqueIdentifier>{5dbdce2f-f53f-493d-bb75-9621458854fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\rtos">
+      <UniqueIdentifier>{799c27ce-dc71-4200-bae6-0f61ce194813}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\rtos\include">
+      <UniqueIdentifier>{7aa3bb59-1341-4116-8a0d-ea70320f1344}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\rtos\include\rtos">
+      <UniqueIdentifier>{5c32b581-eb26-40ff-b60e-2c8f0ab9a206}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\rtos\source">
+      <UniqueIdentifier>{9166e508-f843-4aa1-a1be-317971e90f2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\rtos\tests">
+      <UniqueIdentifier>{471ab233-8d3f-4043-8b0e-6ad84676f355}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage">
+      <UniqueIdentifier>{5a8414f1-7e2f-42bd-b373-03cc2004b609}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice">
+      <UniqueIdentifier>{1d684814-74ee-40f6-bf24-331967969aa4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_DATAFLASH">
+      <UniqueIdentifier>{95d50935-ccc1-4a34-9c42-d70e1fd491c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_FLASHIAP">
+      <UniqueIdentifier>{5ab3cfe9-5eea-40bf-b346-3c1b45a9c960}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_I2CEE">
+      <UniqueIdentifier>{fe185627-5cd1-4a5b-8216-5e02cc213277}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_OSPIF">
+      <UniqueIdentifier>{0b206121-8675-4e47-946a-0b29d9bf37a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_QSPIF">
+      <UniqueIdentifier>{da8f5b67-81fb-4aca-860f-58e19458bd1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_SD">
+      <UniqueIdentifier>{3ed02ab1-f9b8-42d8-afb9-a5f23856de56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_SPIF">
+      <UniqueIdentifier>{69f77cb3-0b34-47c5-926c-22b3a592eb38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\COMPONENT_SPINAND">
+      <UniqueIdentifier>{b786712a-8a6e-4044-9c50-5b3a94749826}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\include">
+      <UniqueIdentifier>{e2b88749-32ef-4873-bd11-629d18546b40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\source">
+      <UniqueIdentifier>{aa2e3256-c6f5-4a01-88b9-af5b3e64985f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\blockdevice\tests">
+      <UniqueIdentifier>{69dc67c8-f7d9-4094-9a01-fc7fc4b22da4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs">
+      <UniqueIdentifier>{5d99654f-6e74-48a8-98d2-4258706f41f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\BlockDevices">
+      <UniqueIdentifier>{765060c6-fa9b-42e3-9d59-11cf4d791f51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\Configuration">
+      <UniqueIdentifier>{3bb8299d-10b1-4c70-917a-706ef22ca9c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\FileSystemStore">
+      <UniqueIdentifier>{e8f3d8c6-cdcc-475c-81d8-882db6fa1742}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\KVStore">
+      <UniqueIdentifier>{53fadc7b-b62d-4e3d-b8c6-9226360946f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\SecureStore">
+      <UniqueIdentifier>{7d340c3b-0055-4465-a64e-f34f854a2843}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\docs\TDBStore">
+      <UniqueIdentifier>{707e3684-f614-44d2-9c29-4ec041bb55e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem">
+      <UniqueIdentifier>{d1440a9d-f95e-4eb9-ac2c-4cb99a4521cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\fat">
+      <UniqueIdentifier>{cc3c7039-6597-4fdf-b41f-221036c2dd50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\include">
+      <UniqueIdentifier>{9f7e4c74-8e00-46b2-ab77-75873385e6e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\littlefs">
+      <UniqueIdentifier>{ea8cc510-92b7-49d1-a370-4dd18f6337e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\littlefsv2">
+      <UniqueIdentifier>{ce5960c8-1e3b-48d2-a030-98b429080d41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\source">
+      <UniqueIdentifier>{a2f0ef30-7ab0-4bbc-bfb2-94453eff46df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\filesystem\tests">
+      <UniqueIdentifier>{a30d6cb2-dec0-406b-ba20-a1d4f43bad3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore">
+      <UniqueIdentifier>{31b74128-134e-45a2-91d6-3ef8fa90bb6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\direct_access_devicekey">
+      <UniqueIdentifier>{dfa838a9-a40d-417d-a3ff-6dccaa51b92b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\filesystemstore">
+      <UniqueIdentifier>{fa539d8c-2553-46e6-801d-f7ae2b37807c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\include">
+      <UniqueIdentifier>{4b36f94b-8072-4480-b541-b8d25fd60cd3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\kvstore_global_api">
+      <UniqueIdentifier>{47b6aec3-0600-4fc4-9ee7-99b78fc23f6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\kv_config">
+      <UniqueIdentifier>{2cc56a7b-fd84-4317-a2aa-00408c8de8fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\securestore">
+      <UniqueIdentifier>{0f9fda8c-bb10-41b7-b4d5-46386d479fc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\tdbstore">
+      <UniqueIdentifier>{95f7cfc1-f229-4977-93d5-590897088c24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\kvstore\tests">
+      <UniqueIdentifier>{5f346e91-c3eb-4d80-a489-a2b6d2a7fe8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\platform">
+      <UniqueIdentifier>{7ffd8773-4ab3-4ea8-9a61-b19e3c4d07c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\storage\platform\source">
+      <UniqueIdentifier>{14a1ee0f-6431-4012-85bb-09def071cde0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets">
+      <UniqueIdentifier>{985992d5-a687-4338-9b28-68d00ff9c00a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM">
+      <UniqueIdentifier>{3fed0cac-4bfe-4908-b520-e89ed501a8c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0">
+      <UniqueIdentifier>{4a24804f-9fb5-4302-b069-b4f842d57ae7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1">
+      <UniqueIdentifier>{ce7bc494-d4e1-48c2-96b2-e4e636b10dd4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2">
+      <UniqueIdentifier>{ada3886f-b548-470f-bef0-bc37a6174103}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3">
+      <UniqueIdentifier>{ef8ef945-8dfd-47de-bb44-1635b234ea98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4">
+      <UniqueIdentifier>{56ed79a9-dd51-42c3-a7f0-9b626e82a788}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7">
+      <UniqueIdentifier>{3ea423b9-7fb8-4d5a-8091-bf061d1cf693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0">
+      <UniqueIdentifier>{7f26086d-59bb-4c69-bb42-d3ee3b0ec855}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4">
+      <UniqueIdentifier>{91f68913-ac58-43d0-bb69-e150ff15ab11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7">
+      <UniqueIdentifier>{73d79cb0-5d81-4368-952e-1c88dccef597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0">
+      <UniqueIdentifier>{a8204fc0-4d9c-4642-b8ff-555f81815675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1">
+      <UniqueIdentifier>{323be65b-3c93-4481-a6e5-23549a315993}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4">
+      <UniqueIdentifier>{e787bec9-58cb-48b4-b925-58b6b31a7d36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5">
+      <UniqueIdentifier>{61f25a32-15af-4c6c-a714-d9549b80061c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5">
+      <UniqueIdentifier>{c1b96156-26aa-48bf-a41a-c88fa36701bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB">
+      <UniqueIdentifier>{620143d6-8fcb-42ef-9a6e-8b6cb995d7af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL">
+      <UniqueIdentifier>{11258041-d6e3-4b2a-88c1-8539afbb3830}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools">
+      <UniqueIdentifier>{0143d6ee-a572-4de5-ada4-6e339f97f34d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\arm_pack_manager">
+      <UniqueIdentifier>{e6e91784-b761-498f-81bf-120ed8f4137b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\arm_pack_manager\__pycache__">
+      <UniqueIdentifier>{cb076299-d7b1-41bf-b586-575991eeb238}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\bootloaders">
+      <UniqueIdentifier>{0bd59860-778b-4db9-a844-063b3619feac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\bootloaders\MTS_DRAGONFLY_F411RE">
+      <UniqueIdentifier>{a26d484d-4c7e-4016-8218-026b04a9ea90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\bootloaders\MTS_MDOT_F411RE">
+      <UniqueIdentifier>{378afbdb-3584-4bc1-a1e8-bb2b2776de13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\cmake">
+      <UniqueIdentifier>{46902c0d-107b-4d2e-9da1-f5a8a77f36f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\cmake\cores">
+      <UniqueIdentifier>{896cbfcc-e9d0-43ed-988b-597493946eb6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\cmake\profiles">
+      <UniqueIdentifier>{e0b7f05a-97e9-463f-9fb8-209176262189}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\cmake\tests">
+      <UniqueIdentifier>{2f9fec53-43af-4237-971f-d67dc990aee4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\cmake\toolchains">
+      <UniqueIdentifier>{a2890c99-c250-4162-9537-ce247efc3665}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\config">
+      <UniqueIdentifier>{9364d79b-ef09-4a3d-ad93-56e779470685}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\config\__pycache__">
+      <UniqueIdentifier>{f3d92626-4ebc-4e97-8f5a-a7b16c3358ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\debug_tools">
+      <UniqueIdentifier>{a97dd2ac-d927-44ab-bfad-07cdd7a2f61a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\debug_tools\crash_log_parser">
+      <UniqueIdentifier>{f35aff2e-7492-4153-8bb0-299c63732316}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export">
+      <UniqueIdentifier>{75b3a8fe-21cf-401a-9076-58913c10c0b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\atmelstudio">
+      <UniqueIdentifier>{8959ca4d-df8e-4ce0-b97b-67bf737dd11f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\cces">
+      <UniqueIdentifier>{c748a98d-4176-4a59-a4c8-02fef30cfb91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\cdt">
+      <UniqueIdentifier>{510dd683-f0f1-4e3b-bafa-9d1bdc12436a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\cmake">
+      <UniqueIdentifier>{8ce38001-9e21-4e27-8232-5e072e1e23a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\cmsis">
+      <UniqueIdentifier>{8e7b69b6-3f7d-4596-8c60-ce268e2a11a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\codeblocks">
+      <UniqueIdentifier>{6f957cf8-f1ef-4311-8e20-dc810de289c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\coide">
+      <UniqueIdentifier>{43368224-3b3c-46f1-aa03-1a7e7d71cb59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\e2studio">
+      <UniqueIdentifier>{df11e742-b716-4d0f-9ef8-f58f2e470025}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\embitz">
+      <UniqueIdentifier>{141bf2d8-3767-4d50-94e4-6ae8a266e545}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\gnuarmeclipse">
+      <UniqueIdentifier>{46d34489-53fd-4def-a972-c4e567ae3323}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\iar">
+      <UniqueIdentifier>{c464b143-860e-4aea-98d7-423265ee3ead}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\kds">
+      <UniqueIdentifier>{813282a9-bfca-4457-aaa3-d1e26d47ee2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\lpcxpresso">
+      <UniqueIdentifier>{1ac4ef3f-db18-44f7-9538-afe7297399e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\makefile">
+      <UniqueIdentifier>{b17a53ef-df16-4614-99f9-184576a4ec7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\mcuxpresso">
+      <UniqueIdentifier>{2ae864d0-96c5-409c-adc2-76fb5a210ccc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\nb">
+      <UniqueIdentifier>{fb523ff9-9061-4e6a-a6bb-a145731b055f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\qtcreator">
+      <UniqueIdentifier>{f7b63320-f420-4f4f-9ce5-38fcb1194f42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\simplicity">
+      <UniqueIdentifier>{c639b309-f865-4d72-893d-b1ced580ad03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\sw4stm32">
+      <UniqueIdentifier>{4cfe2db9-1b32-4333-90d4-dded7f673ca1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\uvision">
+      <UniqueIdentifier>{fc6117ae-9f4e-4b02-bd79-45c1929e9566}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\vscode">
+      <UniqueIdentifier>{cb64370f-179d-4b96-95bb-e6609cc7f455}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\export\zip">
+      <UniqueIdentifier>{14ec07df-466d-4822-afea-d0c906771970}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\flash_algo">
+      <UniqueIdentifier>{99637afe-7d34-4f89-b6e5-95d609a21c56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\flash_algo\__pycache__">
+      <UniqueIdentifier>{6b8ce84b-2cb9-48ce-839c-2d7ad72782e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\importer">
+      <UniqueIdentifier>{e4054f43-1a9b-45d1-9b6a-c5136abe0010}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\notifier">
+      <UniqueIdentifier>{658dbad3-bce8-4a13-b85f-a677206365ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\notifier\__pycache__">
+      <UniqueIdentifier>{88364a5c-bc6b-4240-8688-13016e677d20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\profiles">
+      <UniqueIdentifier>{e0f73bd6-54a3-43be-a089-83188d5c0e1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\profiles\extensions">
+      <UniqueIdentifier>{528ac194-4901-446c-b7de-797bdc010724}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\psa">
+      <UniqueIdentifier>{4e9a1436-728c-448f-abd3-be34306e9d2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\psa\tfm">
+      <UniqueIdentifier>{cb1c4cee-182c-49c1-b273-926bf6bc1fa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\resources">
+      <UniqueIdentifier>{65be22a0-28af-4e6e-84ea-4f19d36541a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\resources\__pycache__">
+      <UniqueIdentifier>{560cef5e-c7bc-46d3-84d3-9a58827b5533}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test">
+      <UniqueIdentifier>{258f1c7e-ef02-4f17-b7f0-06a57dfab43e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\build_api">
+      <UniqueIdentifier>{726dc1e1-543e-45fb-8c84-b75757c471c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\ci">
+      <UniqueIdentifier>{f417c678-1031-4747-b5a8-627ce48c7ce9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\config">
+      <UniqueIdentifier>{3540f685-7864-4a97-97a8-03e1e50774f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\examples">
+      <UniqueIdentifier>{64a35e65-8e25-4b96-8e94-3760467cdf12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\memap">
+      <UniqueIdentifier>{3c1abdac-b8a2-4dde-8a9e-aa291cc58db9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\psa">
+      <UniqueIdentifier>{f2981514-9733-4cd1-94e3-b253d1fe9ca4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\resources">
+      <UniqueIdentifier>{7e3aaba1-1600-41e1-8450-cb74b313f113}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\test_api">
+      <UniqueIdentifier>{deec1982-9423-4614-bc9d-b7b7aa3f47ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test\toolchains">
+      <UniqueIdentifier>{4012a129-8d0e-407c-9a16-a6ada8d73d9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\test_configs">
+      <UniqueIdentifier>{1b9e0285-5992-4e93-b825-797773877218}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\toolchains">
+      <UniqueIdentifier>{f5754806-7218-4e4c-b375-12d92df8aa4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\toolchains\__pycache__">
+      <UniqueIdentifier>{b224fe52-4efc-48d6-8ad8-416ff3ad3067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\mbed\tools\__pycache__">
+      <UniqueIdentifier>{a441a688-8fac-436a-8a0f-902a0af3da4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\core\USB">
+      <UniqueIdentifier>{1c53ff92-084f-428d-8fe4-c4907ce5ae8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\libraries">
+      <UniqueIdentifier>{d6d0282d-45bc-4bb5-a289-d32649979fec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\libraries\Servo">
+      <UniqueIdentifier>{ff6c23ff-b0fa-43f7-913b-ef0a34649091}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\libraries\RPC">
+      <UniqueIdentifier>{c79edfae-3968-4ee4-b8f2-813f70fdf2a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\_micro-api-readonly\libraries\Arduino_MachineControl">
+      <UniqueIdentifier>{288c3d7a-60ab-4897-9d15-2d8cd3256c57}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="__vm\.ValveSwitchboard.vsarduino.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sensirion-lf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mp6_highdriver4.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="code_version.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FlashIAPLimits.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fluidics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\Arduino.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\macros.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\overloads.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\pinDefinitions.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\Serial.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\timer.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring_private.h">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\ArduinoAPI.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Binary.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\CanMsg.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\CanMsgRingbuffer.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Client.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Common.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Compat.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\HardwareCAN.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\HardwareI2C.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\HardwareSerial.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\HardwareSPI.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Interrupts.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\IPAddress.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\itoa.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\PluggableUSB.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Print.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Printable.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\RingBuffer.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Server.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Stream.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\String.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Udp.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\USBAPI.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\WCharacter.h">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Client.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\HardwareSerial.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\IPAddress.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Print.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Printable.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Server.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Stream.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\Udp.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated\WString.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated-avr-comp\avr\dtostrf.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated-avr-comp\avr</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated-avr-comp\avr\interrupt.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated-avr-comp\avr</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\deprecated-avr-comp\avr\pgmspace.h">
+      <Filter>src\_micro-api-readonly\core\api\deprecated-avr-comp\avr</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\as_mbed_library\pinmode_arduino.h">
+      <Filter>src\_micro-api-readonly\core\as_mbed_library</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\as_mbed_library\pins_arduino.h">
+      <Filter>src\_micro-api-readonly\core\as_mbed_library</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\mbed.h">
+      <Filter>src\_micro-api-readonly\core\mbed</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\cmsis\device\mbed_cmsis_conf.h">
+      <Filter>src\_micro-api-readonly\core\mbed\cmsis\device</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\FEATURE_BLE\source\BLEInstanceBase.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\FEATURE_BLE\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\lorawan\system\LoRaWANTimer.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\lorawan\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\lorawan\system\lorawan_data_structures.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\lorawan\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\lwipstack\lwip-sys\lwip_random.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\lwipstack\lwip-sys</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\lwipstack\lwip-sys\lwip_tcp_isn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\lwipstack\lwip-sys</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\mbedtls\source\check_crypto_config.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\mbedtls\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\mbedtls\source\ssl_invasive.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\mbedtls\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\mbedtls\source\ssl_tls13_keys.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\mbedtls\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos\arm_hal_interrupt_private.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos\ns_event_loop.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos\ns_event_loop_mutex.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos\ns_file_system_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos\ns_hal_init.h">
+      <Filter>src\_micro-api-readonly\core\mbed\connectivity\nanostack\nanostack-hal-mbed-cmsis-rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\AnalogIn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\AnalogOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\BufferedSerial.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\BusIn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\BusInOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\BusOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\CAN.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\DigitalIn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\DigitalInOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\DigitalOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\FlashIAP.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\HighResClock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\I2C.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\I2CSlave.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\InterruptIn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\LowPowerClock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\LowPowerTicker.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\LowPowerTimeout.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\LowPowerTimer.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\MbedCRC.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\OSPI.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\PortIn.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\PortInOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\PortOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\PwmOut.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\QSPI.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\RawCAN.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\RealTimeClock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\ResetReason.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\SerialBase.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\SerialWireOutput.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\SPIMaster.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\SPISlave.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\Ticker.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\TickerDataClock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\Timeout.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\Timer.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\TimerEvent.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\UnbufferedSerial.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\drivers\include\drivers\Watchdog.h">
+      <Filter>src\_micro-api-readonly\core\mbed\drivers\include\drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\equeue.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\Event.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\EventQueue.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\mbed_events.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\mbed_shared_queues.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\events\include\events\UserAllocatedEvent.h">
+      <Filter>src\_micro-api-readonly\core\mbed\events\include\events</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\analogin_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\analogout_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\buffer.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\can_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\can_helper.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\crc_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\critical_section_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\dma_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\flash_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\gpio_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\gpio_irq_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\i2c_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\itm_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\LowPowerTickerWrapper.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\lp_ticker_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\mbed_lp_ticker_wrapper.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\mpu_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\ospi_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\pinmap.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\PinNameAliases.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\port_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\pwmout_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\qspi_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\reset_reason_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\rtc_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\serial_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\sleep_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\spi_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\static_pinmap.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\ticker_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\trng_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\us_ticker_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\include\hal\watchdog_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\include\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\TARGET_FLASH_CMSIS_ALGO\flash_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\TARGET_FLASH_CMSIS_ALGO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\hal\usb\TARGET_Templates\USBPhyHw.h">
+      <Filter>src\_micro-api-readonly\core\mbed\hal\usb\TARGET_Templates</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\ATCmdParser.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\Callback.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\CircularBuffer.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\CriticalSectionLock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\CThunk.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\DeepSleepLock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\DirHandle.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FileBase.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FileHandle.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FileLike.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FilePath.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FileSystemHandle.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\FileSystemLike.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\LocalFileSystem.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_application.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_assert.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_atomic.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_chrono.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_critical.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_debug.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_enum_flags.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_error.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_interface.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_mem_trace.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_mktime.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_mpu_mgmt.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_poll.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_power_mgmt.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_preprocessor.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_retarget.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_rtc_time.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_semihost_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_stats.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_thread.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_toolchain.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_version.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\mbed_wait_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\NonCopyable.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\platform.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\PlatformMutex.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\ScopedLock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\ScopedRamExecutionLock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\ScopedRomWriteLock.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\SharedPtr.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\SingletonPtr.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\Span.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\Stream.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\include\platform\Transaction.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\include\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\source\mbed_crash_data_offsets.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\source\minimal-printf\mbed_printf_implementation.h">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\source\minimal-printf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\ConditionVariable.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\EventFlags.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Kernel.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Mail.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\mbed_rtos_types.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\MemoryPool.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Mutex.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Queue.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\rtos.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Semaphore.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\ThisThread.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\include\rtos\Thread.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\include\rtos</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\source\rtos_handlers.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\rtos\source\rtos_idle.h">
+      <Filter>src\_micro-api-readonly\core\mbed\rtos\source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\gpio_object.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\lp_ticker_defines.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\mbed_rtx.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\nvic_addr.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\PeripheralPins.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\PinNamesTypes.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\PortNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\rtc_api_hal.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\serial_api_hal.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\stm32_assert.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\stm_i2c_api.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\USBPhyHw.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\us_ticker_defines.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F0\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F1\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\flash_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F2\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F3\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F4\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32F7\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32F7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G0\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32G4\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32G4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32H7\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32H7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L0\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L0</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L1\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L4\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32L5\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32L5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\can_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32U5\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32U5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WB\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\cmsis.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\gpio_irq_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\i2c_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\objects.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\PeripheralNames.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\pin_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\pwmout_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\spi_device.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\targets\TARGET_STM\TARGET_STM32WL\us_ticker_data.h">
+      <Filter>src\_micro-api-readonly\core\mbed\targets\TARGET_STM\TARGET_STM32WL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\PluggableUSBDevice.h">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\PluggableUSBSerial.h">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\USBCDC.h">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\Servo.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\avr\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\mbed\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\megaavr\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\nrf52\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\renesas\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\sam\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\samd\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\stm32f4\ServoTimers.h">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\src\RPC.h">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\src\RPC_client.h">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\src\SerialRPC.h">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\Arduino_MachineControl.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\ArduinoIOExpander.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\I2Cdev.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\TCA6424A.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\MAX31865\MAX31865.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\QEI\QEI.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\RTC\PCF8563T.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\THERMOCOUPLE\MAX31855.h">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClInclude>
+    <ClInclude Include="ExpWeightedMovingStats.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sensirion-lf.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mp6_highdriver4.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ValveSwitchboard.ino" />
+    <ClCompile Include="fluidics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\abi.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\arm_hal_random.c">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\Interrupts.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\itoa.c">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\main.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\pinToIndex.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\random_seed.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\Serial.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\timer.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\Tone.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring_analog.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring_digital.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring_pulse.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\wiring_shift.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\WMath.cpp">
+      <Filter>src\_micro-api-readonly\core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\CanMsg.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\CanMsgRingbuffer.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Common.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\IPAddress.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\PluggableUSB.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Print.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\Stream.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\api\String.cpp">
+      <Filter>src\_micro-api-readonly\core\api</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\as_mbed_library\variant.cpp">
+      <Filter>src\_micro-api-readonly\core\as_mbed_library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\mbed\platform\cxxsupport\mstd_mutex.cpp">
+      <Filter>src\_micro-api-readonly\core\mbed\platform\cxxsupport</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\PluggableUSBDevice.cpp">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\USBCDC.cpp">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\cores\arduino\USB\USBSerial.cpp">
+      <Filter>src\_micro-api-readonly\core\USB</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\avr\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\mbed\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\megaavr\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\nrf52\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\renesas\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\sam\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\samd\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\src\stm32f4\Servo.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\src\RPC.cpp">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\src\SerialRPC.cpp">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\Objects.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\ArduinoIOExpander.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\I2Cdev.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\ioexpander\TCA6424A.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\MAX31865\MAX31865.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\QEI\QEI.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\RTC\PCF8563T.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\src\utility\THERMOCOUPLE\MAX31855.cpp">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="board.txt" />
+    <Text Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\keywords.txt">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </Text>
+    <Text Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\LICENSE.txt">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </Text>
+    <Text Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\keywords.txt">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </Text>
+    <Text Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\LICENSE.txt">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+    <None Include="..\..\..\..\AppData\Local\arduino15\libraries\Servo\library.properties">
+      <Filter>src\_micro-api-readonly\libraries\Servo</Filter>
+    </None>
+    <None Include="..\..\..\..\AppData\Local\Arduino15\packages\arduino\hardware\mbed_portenta\4.0.6\libraries\RPC\library.properties">
+      <Filter>src\_micro-api-readonly\libraries\RPC</Filter>
+    </None>
+    <None Include="..\..\..\Documents\Arduino\libraries\Arduino_MachineControl\library.properties">
+      <Filter>src\_micro-api-readonly\libraries\Arduino_MachineControl</Filter>
+    </None>
+  </ItemGroup>
+</Project>
